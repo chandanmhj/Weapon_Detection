@@ -1,5 +1,7 @@
 # SmartVision - React + Flask rebuild
 
+Explore a computer vision prototype for live weapon detection, alerts and event monitoring.
+
 Real-time weapon / threat detection. Same techniques as the original (YOLO11 detector, ByteTrack
 tracking, MediaPipe pose + LSTM action recognition, SQLite incidents, ntfy phone alerts), rebuilt as
 a **React** front end and a **Flask** back end, with the video path redesigned for low latency.
